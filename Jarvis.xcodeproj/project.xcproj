@@ -11,8 +11,21 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "Jarvis", "target-membership": [ "Jarvis" ] },
     {
+      "kind": "folder",
+      "path": "Jarvis",
+      "target-membership": [
+        "Jarvis",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "Jarvis",
+          "exclusions": [
+            "Info.plist",
+          ],
+        },
+      ],
+    }, {
       "kind": "group",
       "name": "Products",
       "children": [
@@ -32,6 +45,8 @@
         "resources",
       ],
       "build-settings": {
+        "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
+        "ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS": "YES",
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "1",
         "DEVELOPMENT_TEAM": "Q2L22F9MK7",
@@ -39,6 +54,13 @@
         "ENABLE_PREVIEWS": "YES",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Jarvis/Info.plist",
+        "INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription": "Jarvis accesses your calendar to read and create events when you ask.",
+        "INFOPLIST_KEY_NSContactsUsageDescription": "Jarvis searches your contacts when you ask it to find someone.",
+        "INFOPLIST_KEY_NSLocationWhenInUseUsageDescription": "Jarvis uses your location only when you ask for a driving travel-time estimate.",
+        "INFOPLIST_KEY_NSMicrophoneUsageDescription": "Jarvis uses the microphone so you can speak to your assistant.",
+        "INFOPLIST_KEY_NSRemindersFullAccessUsageDescription": "Jarvis accesses your reminders to read and create reminders when you ask.",
+        "INFOPLIST_KEY_NSSpeechRecognitionUsageDescription": "Jarvis uses speech recognition to turn your spoken requests into text.",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]": "YES",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]": "YES",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]": "YES",
@@ -49,10 +71,11 @@
         "INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]": "UIStatusBarStyleDefault",
         "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad": "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
         "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone": "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
+        "IPHONEOS_DEPLOYMENT_TARGET": "26.0",
         "LD_RUNPATH_SEARCH_PATHS": "@executable_path/Frameworks",
         "LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]": "@executable_path/../Frameworks",
         "MARKETING_VERSION": "1.0",
-        "PRODUCT_BUNDLE_IDENTIFIER": "devplaceholder.$(PROJECT_UNIQUE_VALUE:identifier).$(PRODUCT_NAME:rfc1034identifier)",
+        "PRODUCT_BUNDLE_IDENTIFIER": "com.q2l22f9mk7.jarvis",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "REGISTER_APP_GROUPS": "YES",
         "SDKROOT": "auto",
